@@ -1,10 +1,10 @@
 {
   "base_url": "assets",
-  "latest_cycle": "20261203_00Z",
+  "latest_cycle": "20261204_00Z",
   "available_cycles": [
-    "20261201_00Z",
     "20261202_00Z",
-    "20261203_00Z"
+    "20261203_00Z",
+    "20261204_00Z"
   ],
   "regions": {
     "plataforma": "Plataforma",
